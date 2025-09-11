@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAV</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container hd1"><a href="index.html" class="logo"><i class="fa-solid fa-landmark"></i>NAV</a>
+            <div class="hd2" id="hamburger"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="hd3"><i class="fa-solid fa-bell"></i></div>
+            <ul class="hu1" id="nav-menu">
+                <li class="hdul"><a href="#" class="hdula active">home</a></li>
+                <li class="hdul"><a href="#" class="hdula">home</a></li>
+                <li class="hdul"><a href="#" class="hdula">home</a></li>
+                <li class="hdul"><a href="#" class="hdula">home</a></li>
+                <li class="hdul"><a href="#" class="hdula">home</a></li>
+                <button type="button" class="btn btn-primary">Primary</button>
+            </ul>
+        </div>
+        
+
+    </header>
+    <div class="modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Modal title</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Modal body text goes here.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    
+
+<div id="liveAlertPlaceholder"></div>
+<button type="button" class="btn btn-primary" id="liveAlertBtn">Show live alert</button>
+<main>
+    <div>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis sint sunt non eum minus? Quisquam animi fuga autem laudantium. Doloremque rerum ex quidem corrupti veniam ut incidunt id iure autem iusto! Possimus fugiat quae eligendi, sit asperiores hic sint laboriosam nihil corrupti! Quam facere quidem impedit quia accusantium illum labore ullam maxime commodi vitae ex nam voluptas dolore inventore consequatur velit minima obcaecati nobis saepe, eaque amet. Error veritatis, dolore ipsa consequatur nesciunt deleniti, magnam pariatur sapiente molestias repellendus harum velit? Hic nam excepturi voluptates blanditiis obcaecati rem, maiores fuga ipsa tenetur. Perferendis ipsam, voluptatibus voluptatem, possimus quidem nemo veniam laudantium rem minima accusamus aperiam harum voluptates tempora commodi sed molestias, doloribus facilis nobis alias obcaecati! Corporis architecto et cupiditate. Id magni reprehenderit aliquid iste dolor sequi voluptas adipisci perspiciatis. Iste quibusdam vero accusamus? Dolorum, suscipit. Asperiores hic, impedit adipisci, nulla quia officiis, saepe architecto eos excepturi deleniti in repudiandae cupiditate vero repellendus consequuntur omnis minima quos veniam et consequatur iure sapiente corporis laborum! Quo ullam vero expedita magnam delectus fugiat repellendus saepe, ipsum laborum labore commodi ad quia molestias, minima quibusdam dolore mollitia voluptatibus? Aspernatur aperiam tempore, vitae ducimus error at accusamus praesentium, offiostrum quae at dolorum iure, porro, ullam neqitis. Exercitationem cum earum ratione consectetur quaerat rem blanditiis excepturi similique eveniet optio? Dolorem minima amet molestiae quisquam e.</p>
+    </div>
+</main>
+<footer class="pa">
+    <div>
+        <p>hi</p>
+        <li><a href="#">ki</a></li>
+        <h1>hi man</h1>
+    </div>
+</footer>
+
+    <script>
+        // Simple JavaScript for navigation and interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            
+            // Mobile menu toggle
+            if (hamburger) {
+                hamburger.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                });
+            }
+        });
+const myModal = document.getElementById('myModal')
+const myInput = document.getElementById('myInput')
+
+myModal.addEventListener('shown.bs.modal', () => {
+  myInput.focus()
+})
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<script src="main.js"></script>
+</body>
+</html>
